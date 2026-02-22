@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Эллиот & София | Свадебное приглашение</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Great+Vibes&family=Cormorant+Garamond:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <!-- Фоновые элементы -->
+    <div class="petals"></div>
+    <div class="petals petals-2"></div>
+    
+    <!-- Основной контейнер -->
+    <div class="container">
+        <!-- Заголовок с инициалами -->
+        <header class="header">
+            <div class="initials-container">
+                <div class="initials">E & S</div>
+                <div class="subtitle">Эллиот & София</div>
+            </div>
+        </header>
+
+        <!-- Основное содержимое -->
+        <main class="main-content">
+            <!-- Дата и время -->
+            <section class="details-section">
+                <div class="date-time">
+                    <div class="date">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>24 Августа 2024</span>
+                    </div>
+                    <div class="time">
+                        <i class="fas fa-clock"></i>
+                        <span>16:00</span>
+                    </div>
+                </div>
+                
+                <!-- Основной текст приглашения -->
+                <div class="invitation-text">
+                    <p class="greeting">Дорогие друзья и родные!</p>
+                    <p>С большой радостью приглашаем вас разделить с нами самый важный день в нашей жизни — день нашей свадьбы!</p>
+                    <p>Ваше присутствие сделает наш праздник еще более теплым и незабываемым.</p>
+                </div>
+                
+                <!-- Место проведения -->
+                <div class="location">
+                    <div class="location-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="location-details">
+                        <h3>Ресторан "Белая сирень"</h3>
+                        <p>ул. Цветочная, 24, Санкт-Петербург</p>
+                        <button class="map-btn" id="mapBtn">
+                            <i class="fas fa-directions"></i> Показать на карте
+                        </button>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Дополнительная информация -->
+            <section class="additional-info">
+                <div class="info-card">
+                    <i class="fas fa-utensils"></i>
+                    <h4>Фуршет</h4>
+                    <p>18:00 - Сбор гостей и фуршет</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-glass-cheers"></i>
+                    <h4>Банкет</h4>
+                    <p>19:00 - Начало банкета</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-music"></i>
+                    <h4>Танцы</h4>
+                    <p>21:00 - Танцевальная программа</p>
+                </div>
+            </section>
+            
+            <!-- Форма подтверждения -->
+            <section class="rsvp-section">
+                <h2>Подтвердите присутствие</h2>
+                <p>Пожалуйста, дайте знать, сможете ли вы быть с нами в этот день</p>
+                
+                <form id="rsvpForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Ваш email" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="attendance" required>
+                            <option value="" disabled selected>Выберите вариант</option>
+                            <option value="yes">С радостью приду!</option>
+                            <option value="no">К сожалению, не смогу</option>
+                            <option value="maybe">Пока не уверен(а)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Ваши пожелания или диетические предпочтения..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Отправить ответ</button>
+                </form>
+                
+                <div class="rsvp-count">
+                    <p><span id="confirmedCount">0</span> гостей уже подтвердили участие</p>
+                </div>
+            </section>
+            
+            <!-- Фотогалерея -->
+            <section class="gallery-section">
+                <h2>Наши моменты</h2>
+                <div class="gallery">
+                    <!-- Заглушки для фотографий (можно заменить реальными) -->
+                    <div class="photo-placeholder" style="background: linear-gradient(135deg, #f9c5d1 0%, #f9c5d1 100%);">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="photo-placeholder" style="background: linear-gradient(135deg, #c5eff9 0%, #c5eff9 100%);">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="photo-placeholder" style="background: linear-gradient(135deg, #f9e6c5 0%, #f9e6c5 100%);">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <!-- Подвал -->
+        <footer class="footer">
+            <p>С любовью, Эллиот и София</p>
+            <p class="contact">
+                <i class="fas fa-phone"></i> +7 (123) 456-78-90 | 
+                <i class="fas fa-envelope"></i> elliot.sophia.wedding@example.com
+            </p>
+            <div class="music-controls">
+                <button id="musicBtn" class="music-btn">
+                    <i class="fas fa-play"></i> Фоновая музыка
+                </button>
+                <audio id="weddingMusic" loop>
+                    <!-- Музыка добавится через JS -->
+                </audio>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Модальное окно для карты -->
+    <div id="mapModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>Место проведения</h3>
+            <div class="map-placeholder">
+                <p>Здесь будет карта с указанием места проведения</p>
+                <p>Ресторан "Белая сирень"</p>
+                <p>ул. Цветочная, 24, Санкт-Петербург</p>
+                <!-- Для реальной карты можно встроить iframe с Google Maps -->
+            </div>
+        </div>
+    </div>
+    
+    <!-- Уведомление -->
+    <div id="notification" class="notification"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
